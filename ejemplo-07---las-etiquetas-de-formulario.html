@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-struts2-janv-2012/ejemplo-07---etiquetas-de-formulario.html">
+        <link rel="canonical" href="https://stahe.github.io/es-struts2-janv-2012/ejemplo-07---las-etiquetas-de-formulario.html">
       
       
         <link rel="prev" href="ejemplo-06---la-sesion.html">
       
       
-        <link rel="next" href="ejemplo-08---etiquetas-asociadas-a-listas.html">
+        <link rel="next" href="ejemplo-08-las-etiquetas-asociadas-a-listas.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>9. Ejemplo 07 – Etiquetas de formulario - Introducción a Struts 2 a través de ejemplos</title>
+        <title>9. Ejemplo 07 – Las etiquetas de formulario - Introducción a Struts 2 a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#9-ejemplo-07-etiquetas-de-formulario" class="md-skip">
+        <a href="#9-ejemplo-07-las-etiquetas-de-formulario" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              9. Ejemplo 07 – Etiquetas de formulario
+              9. Ejemplo 07 – Las etiquetas de formulario
             
           </span>
         </div>
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-03---claves-de-navegacion.html" class="md-nav__link">
+      <a href="ejemplo-03---las-claves-de-navegacion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Ejemplo 03 – Claves de navegación
+    4. Ejemplo 03 – Las claves de navegación
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-05b---navegacion-por-un-formulario-de-introduccion-de-datos.html" class="md-nav__link">
+      <a href="ejemplo-05b---navegacion-en-un-formulario-de-entrada.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Ejemplo 05B – Navegación por un formulario de introducción de datos
+    7. Ejemplo 05B – Navegación en un formulario de entrada
   
 
     
@@ -535,7 +537,7 @@
   <span class="md-ellipsis">
     
   
-    9. Ejemplo 07 – Etiquetas de formulario
+    9. Ejemplo 07 – Las etiquetas de formulario
   
 
     
@@ -546,14 +548,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="ejemplo-07---etiquetas-de-formulario.html" class="md-nav__link md-nav__link--active">
+      <a href="ejemplo-07---las-etiquetas-de-formulario.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Ejemplo 07 – Etiquetas de formulario
+    9. Ejemplo 07 – Las etiquetas de formulario
   
 
     
@@ -601,10 +603,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#93-archivos-de-mensajes" class="md-nav__link">
+  <a href="#93-los-archivos-de-mensajes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.3. Archivos de mensajes
+        9.3. Los archivos de mensajes
       
     </span>
   </a>
@@ -612,10 +614,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#94-la-vista-formjsp-seccion-de-entrada" class="md-nav__link">
+  <a href="#94-la-vista-formjsp-parte-de-entrada" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.4. La vista [Form.jsp] – sección de entrada
+        9.4. La vista [Form.jsp] – parte de entrada
       
     </span>
   </a>
@@ -623,10 +625,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#95-la-accion-formulario-seccion-de-entrada" class="md-nav__link">
+  <a href="#95-la-accion-form-parte-de-introduccion-de-datos" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.5. La acción [Formulario] – sección de entrada
+        9.5. La acción [Form] – parte de introducción de datos
       
     </span>
   </a>
@@ -634,10 +636,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#96-la-vista-formjsp-seccion-de-confirmacion" class="md-nav__link">
+  <a href="#96-la-vista-formjsp-parte-de-confirmacion" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.6. La vista [Form.jsp] – Sección de confirmación
+        9.6. La vista [Form.jsp] – parte de Confirmación
       
     </span>
   </a>
@@ -645,10 +647,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#97-la-accion-form-seccion-de-confirmacion" class="md-nav__link">
+  <a href="#97-la-accion-form-parte-de-confirmacion" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.7. La acción [Form] – sección de confirmación
+        9.7. La acción [Form] – parte de confirmación
       
     </span>
   </a>
@@ -656,10 +658,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#98-pruebas" class="md-nav__link">
+  <a href="#98-las-pruebas" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.8. Pruebas
+        9.8. Las pruebas
       
     </span>
   </a>
@@ -703,14 +705,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-08---etiquetas-asociadas-a-listas.html" class="md-nav__link">
+      <a href="ejemplo-08-las-etiquetas-asociadas-a-listas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Ejemplo 08 - Etiquetas asociadas a listas
+    10. Ejemplo 08: Las etiquetas asociadas a listas
   
 
     
@@ -757,14 +759,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-09b---validacion-de-modelos.html" class="md-nav__link">
+      <a href="ejemplo-09b---validacion-del-modelo.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Ejemplo 09B – Validación de modelos
+    12. Ejemplo 09B – Validación del modelo
   
 
     
@@ -784,14 +786,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-10-conversion-y-validacion-de-numeros-reales.html" class="md-nav__link">
+      <a href="ejemplo-10---conversion-y-validacion-de-numeros-reales.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Ejemplo 10: Conversión y validación de números reales
+    13. Ejemplo 10 – Conversión y validación de números reales
   
 
     
@@ -811,14 +813,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-11-conversion-y-validacion-de-fechas.html" class="md-nav__link">
+      <a href="ejemplo-11---conversion-y-validacion-de-fechas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Ejemplo 11: Conversión y validación de fechas
+    14. Ejemplo 11 – Conversión y validación de fechas
   
 
     
@@ -838,14 +840,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-12-diversas-conversiones-y-validaciones.html" class="md-nav__link">
+      <a href="ejemplo-12---conversiones-y-validaciones-diversas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Ejemplo 12: diversas conversiones y validaciones
+    15. Ejemplo 12 – Conversiones y validaciones diversas
   
 
     
@@ -953,7 +955,7 @@
   <span class="md-ellipsis">
     
   
-    19. Caso práctico – Versión 1
+    19. Caso práctico – versión 1
   
 
     
@@ -973,14 +975,14 @@
   
   
     <li class="md-nav__item">
-      <a href="estudio-de-caso---version-2.html" class="md-nav__link">
+      <a href="caso-practico---version-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    20. Estudio de caso – Versión 2
+    20. Caso práctico – versión 2
   
 
     
@@ -1037,26 +1039,26 @@
 
 
 
-<p><a id="refheading100511454977699"></a></p>
-<h1 id="9-ejemplo-07-etiquetas-de-formulario">9. <span style="color: #365f91">Ejemplo 07 – Etiquetas de formulario</span></h1>
-<p>Crearemos y utilizaremos el siguiente formulario:</p>
-<p><img src="images/10000000000002450000026D0C92262D.png" width="327" height="349" style="width:8.64cm;height:9.236cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002450000026D0C92262D.png" /></p>
-<p><img src="images/100000000000015600000163ABE2A084.png" width="239" height="248" style="width:6.331cm;height:6.572cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015600000163ABE2A084.png" /></p>
-<p>Ampliaremos el concepto de inyección de parámetros visto para un campo de entrada de texto a otros elementos HTML de un formulario.</p>
-<p><a id="refheading100531454977699"></a></p>
+<p><span id="refheading100511454977699" name="refheading100511454977699" class="odt-bookmark-anchor"></span></p>
+<h1 id="9-ejemplo-07-las-etiquetas-de-formulario">9. <span style="color: #365f91">Ejemplo 07 – Las etiquetas de formulario</span></h1>
+<p>Vamos a crear y utilizar el siguiente formulario:</p>
+<p><img src="images/10000000000002450000026D0C92262D.png" width="327" height="349" style="width:8.64cm;height:9.234cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002450000026D0C92262D.png" /></p>
+<p><img src="images/100000000000015600000163ABE2A084.png" width="239" height="248" style="width:6.331cm;height:6.57cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015600000163ABE2A084.png" /></p>
+<p>Vamos a ampliar el concepto de inyección de parámetros visto para un campo de entrada de texto a los demás elementos HTML de un formulario.</p>
+<p><span id="refheading100531454977699" name="refheading100531454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="91-el-proyecto-netbeans">9.1. <span style="color: #4f81bd">El proyecto NetBeans</span></h2>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000031F000001CBEAC2C9EE.png" width="400" height="230" style="display:inline-block; margin:4px;width:10.571cm;height:6.073cm;" class="odt-zoomable" data-zoom-src="images/100000000000031F000001CBEAC2C9EE.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000031F000001CBEAC2C9EE.png" width="400" height="230" style="display:inline-block; margin:4px;width:10.571cm;height:6.073cm;" class="odt-zoomable" data-zoom-src="images/100000000000031F000001CBEAC2C9EE.png" /></td></tr></table>
 
 <ul>
-  <li>en [1], las vistas del proyecto [<i><b>Formx</b></i>.jsp]
+  <li>en [1], las vistas del proyecto [Formx.jsp]
   </li>
   <li>en [2], el archivo de configuración de Struts y los mensajes internacionalizados
   </li>
-  <li>en [3], las acciones [<i><b>Formx</b></i>.java] y otro archivo de configuración de Struts.
+  <li>en [3], las acciones [Formx.java] y otro archivo de configuración de Struts.
   </li>
 </ul>
 
-<p><a id="refheading100551454977699"></a></p>
+<p><span id="refheading100551454977699" name="refheading100551454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="92-configuracion-de-struts">9.2. <span style="color: #4f81bd">Configuración de Struts</span></h2>
 <p>El archivo [struts.xml] es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
@@ -1064,12 +1066,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;!DOCTYPE struts PUBLIC</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;struts&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;constant</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">struts.custom.i18n.resources</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">messages</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;include</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">file</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">example/example.xml</span><span style="color:#800080">&quot;/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;package</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">default</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">namespace</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">/</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">extends</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">struts-default</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;default-action-ref</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">index</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;action</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">index</span><span style="color:#800080">&quot;&gt;</span></span></span>
@@ -1082,11 +1084,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/struts&gt;</span></span>
 </code></pre></div>
 
-<p><span style="color: #800080"> </span></p>
 <ul>
-  <li>Línea 9: Incluye otro archivo de configuración [example.xml]. Este archivo configura las acciones.
+  <li>línea 9: incluye otro archivo de configuración [example.xml]. Este es el que configurará las acciones.
   </li>
-  <li>Líneas 11–19: el paquete <i>predeterminado</i>. Define una dirección de redireccionamiento para la URL /. Se redirigirá a la URL <i>/example/Form.action</i>.
+  <li>Líneas 11-19: el paquete <i>default</i>. Define una dirección de redireccionamiento para la URL /. Se redirigirá a la URL <i>/example/Form.action</i>.
   </li>
 </ul>
 
@@ -1096,7 +1097,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;!DOCTYPE struts PUBLIC</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;struts&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;package</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">example</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">namespace</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">/example</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">extends</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">struts-default</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;action</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">Form</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">example.Form</span><span style="color:#800080">&quot;&gt;</span></span></span>
@@ -1113,19 +1114,19 @@
 </code></pre></div>
 
 <ul>
-  <li>Líneas 7–17: definen las acciones <i>/example/Form</i>, <i>/example/Form1</i>, <i>/example/Form2, </i>donde <i>/example </i>es el espacio de nombres (línea 7) y <i>Formx son </i>las acciones.
+  <li>líneas 7-17: definen las acciones <i>/example/Form</i>, <i>/example/Form1</i>, <i>/example/Form2</i>, donde <i>/example </i>es el espacio de nombres (línea 7) y <i>Formx </i>las acciones.
   </li>
-  <li>Líneas 8-10: al ejecutar la acción <i>Form </i>se mostrará la vista<i> /example/Form.jsp</i>.
+  <li>líneas 8-10: la ejecución de la acción <i>Form </i>provocará la visualización de la vista <i>/example/Form.jsp</i>.
   </li>
-  <li>Líneas 11-13: al ejecutar la acción <i>Form1 </i>se mostrará la vista<i> /example/Form1.jsp</i>.
+  <li>líneas 11-13: la ejecución de la acción <i>Form1 </i>provocará la visualización de la vista <i>/example/Form1.jsp</i>.
   </li>
-  <li>Líneas 14–16: al ejecutar la acción <i>Form2 </i>se mostrará la vista<i> /example/Form2.jsp</i>.
+  <li>líneas 14-16: la ejecución de la acción <i>Form2 </i>generará la visualización de la vista <i>/example/Form2.jsp</i>.
   </li>
 </ul>
 
-<p><a id="refheading100571454977699"></a></p>
-<h2 id="93-archivos-de-mensajes">9.3. <span style="color: #4f81bd">Archivos de mensajes</span></h2>
-<p>No nos detendremos en la internacionalización del proyecto. Ya hemos tratado este tema en el Ejemplo 01. Proporcionamos el contenido del archivo [messages.properties] para que el lector pueda comprender las vistas que siguen.</p>
+<p><span id="refheading100571454977699" name="refheading100571454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="93-los-archivos-de-mensajes">9.3. <span style="color: #4f81bd">Los archivos de mensajes</span></h2>
+<p>No nos detendremos en la internacionalización del proyecto. Ya la hemos estudiado en el ejemplo 01. A continuación, mostramos el contenido del archivo [messages.properties] para que el lector pueda comprender las vistas que siguen.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">Form.francais=</span><span style="color:#2a00ff">Fran\u00E7ais</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">Form.anglais=</span><span style="color:#2a00ff">Anglais</span></span></span>
@@ -1160,10 +1161,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">Confirmation.hidden=</span><span style="color:#2a00ff">10-hidden</span></span></span>
 </code></pre></div>
 
-<p><a id="refheading100591454977699"></a></p>
-<h2 id="94-la-vista-formjsp-seccion-de-entrada">9.4. <span style="color: #4f81bd">La vista [Form.jsp] – sección de entrada</span></h2>
-<p>Tiene este aspecto:</p>
-<p><img src="images/10000000000002450000026D0C92262D.png" width="327" height="349" style="width:8.64cm;height:9.236cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002450000026D0C92262D.png" /></p>
+<p><span id="refheading100591454977699" name="refheading100591454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="94-la-vista-formjsp-parte-de-entrada">9.4. <span style="color: #4f81bd">La vista [Form.jsp] – parte de entrada</span></h2>
+<p>Su aspecto visual es el siguiente:</p>
+<p><img src="images/10000000000002450000026D0C92262D.png" width="327" height="349" style="width:8.64cm;height:9.234cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002450000026D0C92262D.png" /></p>
 <p>Es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">page</span> <span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;text/html; charset=UTF-8&quot;</span> <span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1173,7 +1174,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.titre&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:head</span><span style="color:#008080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">body</span> <span style="color:#7f007f">background</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:url</span> <span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/ressources/standard.jpg&quot;</span><span style="color:#008080">/&gt;</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.message&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.langues&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;</span></span></span>
@@ -1211,115 +1212,115 @@
 </code></pre></div>
 
 <ul>
-  <li>El formulario comienza en la línea 26 y termina en la línea 38. En la línea 26 falta el atributo <i>`action`</i>. Este atributo especifica la acción a la que se enviarán los datos del formulario. Si falta el atributo <i>`action`</i>, los datos se enviarán a la acción que provocó que se mostrara la vista, en este caso la acción `[Form]`.
+  <li>El formulario comienza en la línea 26 y termina en la línea 38. En la línea 26, falta el atributo <i>action</i>. Este atributo especifica a qué acción se enviarán los datos del formulario. En ausencia del atributo <i>action</i>, se enviarán a la acción que ha dado lugar a la visualización de la vista, en este caso la acción [Form].
   </li>
-  <li>Línea 27: un campo de entrada. El atributo <i>`key` </i>especifica su etiqueta. El atributo <i>`name` </i>es el nombre del parámetro que se enviará. La cadena enviada para este campo tendrá el siguiente formato:
-  </li>
-</ul>
-
-<p><strong>textfield=text_entered</strong></p>
-<p>El nombre del parámetro corresponde a un campo de la acción [Form]. El valor del campo de entrada <em>text_saisi</em> se inyectará en el campo <em>textfield</em> de la acción [Form]. Por el contrario, si se muestra la vista [Form.jsp] tras la acción [Form], el valor del campo de entrada será el del campo <em>textfield</em> de la acción [Form]. Por lo tanto, este campo se utiliza tanto para la lectura como para la escritura. La clase [Form] debe disponer de los métodos <em>getTextField</em> y <em>setTextField</em> para este fin.</p>
-<p>Este razonamiento se aplica a todas las etiquetas input posteriores. No lo repetiremos.</p>
-<ul>
-  <li>Línea 28: entrada de contraseña. La cadena enviada a la acción [Form] tendrá el formato
+  <li>línea 27: un campo de entrada. El atributo <i>key </i>especifica su etiqueta. El atributo <i>name </i>es el nombre del parámetro que se enviará. La cadena enviada para este campo tendrá el siguiente formato:
   </li>
 </ul>
 
-<p><strong>contraseña=contraseña_introducida</strong></p>
-<p>Debe existir un campo <em>de contraseña</em> con sus métodos get/set en la acción [Form].</p>
+<p><strong>textfield=texto_introducido</strong></p>
+<p>El nombre del parámetro corresponde a un campo de la acción [Form]. El valor del campo de entrada <em>texte_saisi</em> se insertará aquí en el campo <em>textfield</em> de la acción [Form]. Por el contrario, si se muestra la vista [Form.jsp] tras la acción [Form], el valor del campo de entrada será el del campo <em>textfield</em> de la acción [Form]. Por lo tanto, este campo se utiliza tanto para lectura como para escritura. Para ello, la clase [Form] debe tener los métodos <em>getTextField</em> y <em>setTextField</em>.</p>
+<p>Este razonamiento es válido para todas las etiquetas de entrada que siguen. No lo repetiremos.</p>
 <ul>
-  <li>Línea 29: Introducción de texto de varias líneas en un área de 5 filas y 40 columnas. La cadena enviada a la acción [Form] tendrá el formato
+  <li>línea 28: introducción de una contraseña. La cadena enviada a la acción [Form] tendrá el formato
+  </li>
+</ul>
+
+<p><strong>password=contraseña_introducida</strong></p>
+<p>Debe existir un campo <em>password</em> con sus métodos get / set en la acción [Form].</p>
+<ul>
+  <li>línea 29: introducción de un texto de varias líneas en un área de 5 filas y 40 columnas. La cadena enviada a la acción [Form] tendrá el formato
   </li>
 </ul>
 
 <p><strong>textarea=entrada</strong></p>
-<p>Debe existir un campo <em>textarea</em> con sus métodos get/set en la acción [Form].</p>
+<p>Debe existir un campo <em>textarea</em> con sus get/set en la acción [Form].</p>
 <ul>
-  <li>Línea 30: una lista desplegable de selección única (<i>size=1</i>). Solo se puede seleccionar un valor de la lista. La cadena enviada a la acción [Form] tendrá el siguiente formato:
+  <li>línea 30: una lista desplegable (<i>size=1</i>) de selección única. Solo se puede seleccionar un valor de la lista. La cadena enviada a la acción [Form] tendrá el siguiente formato:
   </li>
 </ul>
 
 <p><strong>select1=valor_seleccionado</strong></p>
 <p>En la acción [Form] debe existir un campo <em>select1</em> con sus métodos get y set.</p>
-<p>El atributo <em>key</em> es la etiqueta de la lista. El atributo <em>list</em> define la lista de valores que se colocarán en el cuadro combinado. Aquí se llamará al método <em>getSelect1Values</em> de la acción [Form] para rellenar el cuadro combinado. Este método puede devolver una colección, un diccionario o una matriz. En este caso, devolverá una matriz de cadenas [<em>string1</em>, <em>string2</em>, ...] que generará el siguiente código HTML:</p>
-<p>&lt;option value=&quot;<em>string1</em>&quot;&gt;<em>string1</em>&lt;/option&gt;</p>
-<p>&lt;option value=&quot;<em>string2</em>&quot;&gt;<em>string2</em>&lt;/option&gt;</p>
+<p>El atributo <em>key</em> es el título de la lista. El atributo <em>list</em> define la lista de valores que se deben incluir en el cuadro combinado. Aquí, se llamará al método <em>getSelect1Values</em> de la acción [Form] para rellenar el cuadro combinado. Este método puede devolver una colección, un diccionario o una matriz. En este caso, devolverá una matriz de cadenas de caracteres [chaine1, chaine2, ...] que generará el siguiente código HTML:</p>
+<p>&lt;option value=&quot;<em>chaine1</em>&quot;&gt;<em>chaine1</em>&lt;/option&gt;</p>
+<p>&lt;option value=&quot;<em>chaine2</em>&quot;&gt;<em>chaine2</em>&lt;/option&gt;</p>
 <p>...</p>
-<p>El texto entre las etiquetas <em>&lt;option&gt;...&lt;/option&gt;</em> se mostrará en el cuadro combinado. El atributo <em>value</em> especifica el valor que se enviará si el usuario selecciona la opción. En este caso, el atributo <em>value</em> y el texto que se muestra en el cuadro combinado son idénticos. Sin embargo, lo más habitual es que no sea así. Si se selecciona la segunda opción, se enviará la siguiente cadena a la acción [Form]:</p>
-<p><strong>select1=string2</strong></p>
-<p>El campo <em>[Form].select1</em> recibirá entonces el valor <em>string2</em>. Por el contrario, si en el momento en que se muestra el formulario, este campo está establecido en <em>string3</em>, entonces, visualmente, el tercer elemento</p>
-<p>&lt;option value=&quot;<em>string3</em>&quot;&gt;<em>string3</em>&lt;/option&gt;</p>
+<p>El texto entre las etiquetas <em>&lt;option&gt;...&lt;/option&gt;</em> se mostrará en el cuadro combinado. El atributo <em>value</em> designa el valor que se enviará si el usuario selecciona la opción. En este caso, el atributo <em>value</em> y el texto que se muestra en el cuadro combinado son idénticos. En la mayoría de los casos, no es así. Si se selecciona la segunda opción, se enviará la siguiente cadena a la acción [Form]:</p>
+<p><strong>select1=cadena2</strong></p>
+<p>El campo <em>[Form].select1</em> recibirá entonces el valor <em>chaine2</em>. Por el contrario, si en el momento de mostrar el formulario este campo tiene el valor <em>chaine3</em>, entonces, visualmente, el tercer elemento</p>
+<p>&lt;option value=&quot;<em>chaine3</em>&quot;&gt;<em>chaine3</em>&lt;/option&gt;</p>
 <p>aparecerá seleccionado en el cuadro combinado.</p>
-<p>El atributo <em>headerValue</em> establece el texto que se mostrará como primera opción en el cuadro combinado, y <em>headerKey establece</em> el valor que se enviará si el usuario selecciona esta opción.</p>
+<p>El atributo <em>headerValue</em> establece el texto que se mostrará como primera opción del combo y <em>headerKey</em> el valor que se enviará si el usuario elige esta opción.</p>
 <ul>
-  <li>Línea 31: de nuevo, una lista de tamaño 3 (<i>size=3</i>): a diferencia de la lista anterior, en la que solo se ve un elemento, aquí se verán 3 elementos de la lista. El modo de selección sigue siendo el mismo. Solo se puede seleccionar un elemento.
+  <li>línea 31: aquí también hay una lista de tamaño 3 (<i>size=3</i>): a diferencia de la lista anterior, en la que solo se ve un elemento, aquí se verán 3 elementos de la lista. El modo de selección sigue siendo el mismo. Solo se puede seleccionar un elemento.
   </li>
-  <li>Línea 32: otra lista, pero esta vez con selección múltiple (<i>multiple=true</i>). En este caso, el valor enviado a la acción [Form] tendrá el siguiente formato:
+  <li>línea 32: de nuevo una lista, pero de selección múltiple (<i>multiple=true</i>). En este caso, el valor enviado a la acción [Form] tendrá el siguiente formato:
   </li>
 </ul>
 
-<p><strong>select3=string2&amp;select3=string5</strong></p>
-<p>si se han seleccionado las opciones <em>string2</em> y <em>string5</em>. Cuando se envían varios valores para el mismo parámetro —en este caso, select3—, la acción debe tener un campo con el nombre del parámetro y ser de tipo <em>matriz</em>. Así, por ejemplo, aquí la acción [Form] podría tener un campo como:</p>
+<p><strong>select3=cadena2&amp;select3=cadena5</strong></p>
+<p>si se han seleccionado las opciones <em>chaine2</em> y <em>chaine5</em>. Cuando se envían varios valores para un mismo parámetro, en este caso <em>select3</em>, la acción debe tener un campo con el nombre del parámetro y ser de tipo <em>tableau</em>. Así, por ejemplo, aquí la acción [Form] podría tener un campo del tipo:</p>
 <p><strong>String[] select3</strong>;</p>
-<p>y los métodos get/set correspondientes. La matriz <em>select3</em> recibirá entonces la matriz de cadenas de caracteres [<em>string2</em>, <em>string5</em>]. Por el contrario, cuando se muestra la vista [Form.jsp], los valores del campo <em>[Form].select3</em> determinan qué opciones de la lista <em>select3</em> aparecerán seleccionadas. Se trata siempre de una operación de lectura/escritura.</p>
+<p>y los métodos get / set correspondientes. La matriz <em>select3</em> recibirá entonces la matriz de cadenas de caracteres [chaine2,chaine5]. A la inversa, al mostrar la vista [Form.jsp], los valores del campo <em>[Form].select3</em> determinan las opciones de la lista <em>select3</em> que aparecerán seleccionadas. Seguimos en modo lectura/escritura.</p>
 <ul>
-  <li>Línea 33: un grupo de botones de opción. La etiqueta del grupo viene dada por el atributo <i>key</i>. Las etiquetas de los botones individuales vienen dadas por el atributo <i>list</i>. El valor de este atributo es el nombre de un método de la acción [Form] que debe devolver una colección, un diccionario o una matriz. Aquí, el método<i> [Form].getRadioValues </i>devolverá una matriz de cadenas [<i>string1</i>, <i>string2</i>, ...] que generará las siguientes etiquetas HTML:
+  <li>Línea 33: un grupo de botones de radio. El texto del grupo viene dado por el atributo <i>key</i>. Los textos de los botones individuales vienen dados por el atributo <i>list</i>. El valor de este atributo es el nombre de un método de la acción [Form] que debe devolver una colección, un diccionario o una matriz. En este caso, el método <i>[Form].getRadioValues </i>devolverá una matriz de cadenas de caracteres [chaine1,chaine2,...] que generará las siguientes etiquetas HTML:
   </li>
 </ul>
 
-<p>&lt;input type=&quot;radio&quot; name=&quot;radio&quot; ... value=&quot;<em>string1</em>&quot;/&gt;<em>string1</em></p>
-<p>&lt;input type=&quot;radio&quot; name=&quot;radio&quot; ... value=&quot;<em>string2</em>&quot;/&gt;<em>string2</em></p>
+<p>&lt;input type=&quot;radio&quot; name=&quot;radio&quot; ... value=&quot;<em>chaine1</em>&quot;/&gt;<em>chaine1</em></p>
+<p>&lt;input type=&quot;radio&quot; name=&quot;radio&quot; ... value=&quot;<em>chaine2</em>&quot;/&gt;<em>chaine2</em></p>
 <p>...</p>
-<p>Si se selecciona el botón de radio <em>string2</em>, el valor enviado será</p>
-<p><strong>radio=string2</strong></p>
+<p>Si se marca el botón de radio <em>chaine2</em>, el valor enviado será</p>
+<p><strong>radio=cadena2</strong></p>
 <p>y este valor se insertará en el campo <em>[Form].radio</em>.</p>
 <ul>
-  <li>Línea 34: una casilla de verificación. Si se marca, se enviará el siguiente parámetro de cadena a la acción [Form]
+  <li>línea 34: una casilla de verificación. Si está marcada, se enviará la siguiente cadena de parámetros a la acción [Form]
   </li>
 </ul>
 
 <p><strong>checkbox=true</strong></p>
-<p>Si no está marcada, no se envía ninguna cadena de parámetros. Struts 2 cuenta con un mecanismo interno que hace que todo funcione como si la casilla</p>
+<p>Si no está marcada, no se envía ninguna cadena de parámetros. Struts 2 cuenta con un mecanismo interno que hace que todo suceda como si la cadena</p>
 <p><strong>checkbox=false</strong></p>
 <p>se hubiera enviado.</p>
 <ul>
-  <li>Línea 35: una lista de casillas de verificación. Se pueden seleccionar varias casillas. La etiqueta del grupo se proporciona mediante el atributo <i>key</i>. Las etiquetas de las casillas individuales se proporcionan mediante el atributo <i>list</i>. El valor de este atributo es el nombre de un método en la acción [Form] que debe devolver una colección, un diccionario o una matriz. Aquí, el método<i> [Form].getCheckboxlistValues </i>devolverá una matriz de cadenas [<i>string1</i>, <i>string2</i>, ...] que generará las siguientes etiquetas HTML:
+  <li>línea 35: una lista de casillas de selección. Se pueden marcar varias. El texto del grupo se proporciona mediante el atributo <i>key</i>. Los textos de las casillas de selección individuales se proporcionan mediante el atributo <i>list</i>. El valor de este atributo es el nombre de un método de la acción [Form] que debe devolver una colección, un diccionario o una matriz. En este caso, el método <i>[Form].getCheckboxlistValues </i>devolverá una matriz de cadenas de caracteres [chaine1,chaine2,...] que generará las siguientes etiquetas HTML:
   </li>
 </ul>
 
-<p>&lt;input type=&quot;checkbox&quot; name=&quot;checkboxlist&quot; ... value=&quot;<em>string1</em>&quot;/&gt;<em>string1</em></p>
-<p>&lt;input type=&quot;checkbox&quot; name=&quot;checkboxlist&quot; ... value=&quot;<em>string2</em>&quot;/&gt;<em>string2</em></p>
+<p>&lt;input type=&quot;checkbox&quot; name=&quot;checkboxlist&quot; ... value=&quot;<em>chaine1</em>&quot;/&gt;<em>chaine1</em></p>
+<p>&lt;input type=&quot;checkbox&quot; name=&quot;checkboxlist&quot; ... value=&quot;<em>chaine2</em>&quot;/&gt;<em>chaine2</em></p>
 <p>...</p>
-<p>Si el usuario selecciona las casillas de verificación etiquetadas como <em>string2</em> y <em>string5</em>, se enviará la siguiente cadena a la acción [Form]:</p>
-<p><strong>checkboxlist=string2&amp;checkboxlist=string5</strong></p>
-<p>La matriz [<em>string2</em>, <em>string5</em>] se asignará al campo <em>[Form].checkboxlist</em>, que, por lo tanto, debe ser de tipo matriz de cadenas, al igual que las listas de selección múltiple. Por el contrario, cuando se muestra la vista [Form.jsp], los valores del campo <em>[Form].checkboxlist</em> determinan qué casillas de verificación estarán marcadas.</p>
+<p>Si el usuario selecciona las casillas denominadas <em>chaine2</em> y <em>chaine5</em>, se enviará la siguiente cadena de caracteres a la acción [Form]:</p>
+<p><strong>checkboxlist=cadena2&amp;checkboxlist=cadena5</strong></p>
+<p>La tabla [chaine2, chaine5] se asignará al campo <em>[Form].checkboxlist,</em> que, por lo tanto, debe ser de tipo tabla de cadenas de caracteres, al igual que en las listas de selección múltiple. Por el contrario, al visualizar la vista [Form.jsp], los valores del campo <em>[Form].checkboxlist</em> determinan las casillas de verificación que se marcarán.</p>
 <ul>
-  <li>Línea 36: un campo oculto. Un campo oculto es un campo que se envía sin que el usuario lo introduzca. Su valor lo establece el programador. Aquí, el campo oculto tomará su valor del campo<i> [Form].hidden</i>. Este mismo valor se enviará en el formulario:
+  <li>línea 36: un campo oculto. Un campo oculto es un campo que se envía sin que el usuario lo introduzca. Su valor lo fija el programador. Aquí, el campo oculto tomará su valor del campo <i>[Form].hidden</i>. Este mismo valor se enviará en la forma:
   </li>
 </ul>
 
 <p><strong>hidden=algo</strong></p>
-<p>y se reasignará al campo <em>[Form].hidden</em>.</p>
+<p>y reasignado al campo <em>[Form].hidden</em>.</p>
 <ul>
-  <li>Línea 37: un botón <i>de envío</i>. Al hacer clic en este botón, se enviarán todos los valores del formulario a la acción [Form]. La cadena de parámetros enviados tendrá este aspecto:
+  <li>línea 37: un botón de tipo <i>submit</i>. Al hacer clic en este botón, se enviarán todos los valores del formulario a la acción [Form]. La cadena de parámetros enviados tendrá este aspecto:
   </li>
 </ul>
 
-<p><strong>textfield=text&amp;password=&amp;textarea=line1%0D%0Aline2%0D%0A&amp;select1=cero&amp;select2=tres&amp;select3=cero&amp;select3=dos&amp;__multiselect_select3=&amp;radio=azul&amp;checkbox=true&amp;__checkbox_checkbox=true&amp;checkboxlist=v%C3%A9lo&amp;checkboxlist=bus&amp;__multiselect_checkboxlist=&amp;hidden=inicial&amp;submitText=Validar</strong></p>
-<p><a id="refheading100611454977699"></a></p>
-<h2 id="95-la-accion-formulario-seccion-de-entrada">9.5. <span style="color: #4f81bd"><strong>La acción [Formulario] – sección de entrada</strong></span></h2>
+<p><strong>textfield=texto&amp;password=&amp;textarea=línea1%0D%0Alínea2%0D%0A&amp;select1=cero&amp;select2=tres&amp;select3=cero&amp;select3=dos&amp;__multiselect_select3=&amp;radio=azul&amp;checkbox=true&amp;__checkbox_checkbox=true&amp;checkboxlist=bicicleta&amp;checkboxlist=autobús&amp;__multiselect_checkboxlist=&amp;hidden=inicial&amp;submitText=Validar</strong></p>
+<p><span id="refheading100611454977699" name="refheading100611454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="95-la-accion-form-parte-de-introduccion-de-datos">9.5. <span style="color: #4f81bd">La acción [Form] – parte de introducción de datos</span></h2>
 <p>Su código es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">package</span><span style="color:#008080"> </span><span style="color:#000000">example;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">import</span><span style="color:#008080"> </span><span style="color:#000000">com.opensymphony.xwork2.ActionSupport;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">class</span><span style="color:#008080"> </span><span style="color:#000000">Form</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">extends</span><span style="color:#008080"> </span><span style="color:#000000">ActionSupport</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// constructor without parameters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// constructor sin parámetros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">Form()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// form fields</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// campos del formulario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">textfield</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#800000">&quot;texte&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">password</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#800000">&quot;secret&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">textarea</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#800000">&quot;ligne1\nligne2\n&quot;</span><span style="color:#000000">;</span></span></span>
@@ -1336,18 +1337,18 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String[]</span><span style="color:#008080"> </span><span style="color:#000000">checkboxlistValues</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">new</span><span style="color:#008080"> </span><span style="color:#000000">String[]{</span><span style="color:#800000">&quot;voiture&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;tram&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;vélo&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;bus&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;métro&quot;</span><span style="color:#000000">};</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">hidden</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#800000">&quot;initial&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">submitText;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// values selected in select3 field</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// valores seleccionados en el campo select3</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getSelect3SelectedValues()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">getValue(select3);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// values selected in checkboxlist field</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// valores seleccionados en el campo checkboxlist</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getCheckboxlistSelectedValues()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">getValue(checkboxlist);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// utilitarian method</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// método de utilidad</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getValue(String[]</span><span style="color:#008080"> </span><span style="color:#000000">values)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">result</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#800000">&quot;&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">for</span><span style="color:#008080"> </span><span style="color:#000000">(String</span><span style="color:#008080"> </span><span style="color:#000000">value</span><span style="color:#008080"> </span><span style="color:#000000">:</span><span style="color:#008080"> </span><span style="color:#000000">values)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
@@ -1355,52 +1356,51 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">}</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">result;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">// field getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">// getters y setters de los campos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-style:italic;color:#008080">....</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
 <ul>
-  <li>línea 1: el campo asociado a la etiqueta <i>textfield</i> del formulario. Se utiliza para inicializar este campo de entrada, así como para recuperar su valor.  Recibe el valor introducido en este campo en el momento de la solicitud POST.
+  <li>línea 1: el campo asociado a la etiqueta <i>textfield </i>del formulario. Se utilizará para inicializar este campo de entrada, así como para recuperar su valor.  Recibe, en el momento de la llamada a POST, el valor introducido en este campo.
   </li>
-  <li>línea 2: el campo asociado a la etiqueta <i>password</i> del formulario.  Recibe el valor introducido en este campo durante la solicitud POST.
+  <li>línea 2: el campo asociado a la etiqueta <i>password </i>del formulario.  Recibe, en el momento de POST, el valor introducido en este campo.
   </li>
-  <li>línea 13: asociado a la etiqueta <i>textarea</i> del formulario.  Recibe el texto introducido en este campo durante la solicitud POST.
+  <li>línea 13: asociado a la etiqueta <i>textarea </i>del formulario.  Recibe, en el momento del POST, el texto introducido en este campo.
   </li>
-  <li>Línea 14: Asociada a la etiqueta<i> `select1` </i>del formulario, una lista de selección única. Su valor inicial selecciona un elemento del menú desplegable. Se seleccionará el elemento cuyo atributo <i>`value` </i>coincida con este valor. Tras el POST, recibe el atributo <i>`value` </i>de la opción seleccionada en el menú desplegable.
+  <li>línea 14: asociado a la etiqueta <i>select1 </i>del formulario, una lista de selección única. Su valor inicial selecciona un elemento del combo. Se seleccionará el elemento cuyo atributo <i>value </i>sea igual a este valor. En el momento del POST, recibe el atributo <i>value </i>de la opción seleccionada en el cuadro combinado.
   </li>
-  <li>Línea 15: Las cadenas de caracteres que rellenarán el menú desplegable <i>select1</i>.
+  <li>línea 15: las cadenas de caracteres que alimentarán el combo <i>select1</i>.
   </li>
-  <li>Líneas 16 y 17: Igual que <i>select1</i>
+  <li>líneas 16 y 17: lo mismo que <i>select1</i>
   </li>
-  <li>Línea 18: asociada a la etiqueta <i>`select1`</i> del formulario, una lista de selección múltiple. Los valores iniciales de la matriz seleccionan los elementos correspondientes de la lista. Se seleccionarán los elementos cuyo atributo <i>`value` </i>coincida con uno de estos valores. Tras el envío (POST), recibe los atributos <i>`value` </i>de las distintas opciones seleccionadas en el menú desplegable.
+  <li>línea 18: asociada a la etiqueta <i>select1 </i>del formulario, una lista de selección múltiple. Los valores iniciales de la tabla seleccionan los elementos correspondientes de la lista. Se seleccionarán aquellos elementos cuyo atributo <i>value</i> sea igual a uno de estos elementos. En el momento de la ejecución de POST, recibe los atributos <i>value </i>de las diferentes opciones seleccionadas en el cuadro combinado.
   </li>
-  <li>Línea 19: las cadenas de caracteres que rellenarán la lista <i>select3</i>
+  <li>línea 19:  las cadenas de caracteres que alimentarán la lista <i>select3</i>
   </li>
-  <li>Línea 20: Asociada a la etiqueta <i>radio</i> del formulario. Su valor se utiliza para seleccionar uno de los botones de radio: aquel cuyo atributo <i>value </i>coincida con este valor. Recibe el valor del botón de radio seleccionado durante la solicitud POST.
+  <li>línea 20: asociada a la etiqueta <i>radio </i>del formulario. Su valor sirve para marcar uno de los botones de radio, aquel cuyo atributo <i>value</i> sea igual a este valor.  Recibe, en el momento de POST, el valor del botón de opción seleccionado.
   </li>
-  <li>Línea 21: Las distintas etiquetas y valores de los botones de radio.
+  <li>línea 21: los diferentes rótulos y valores de los botones de radio.
   </li>
-  <li>Línea 22: Asociada a la etiqueta <i>checkbox</i> del formulario. Su valor inicial se utiliza para marcar o desmarcar la casilla. Tras el POST, recibe el valor <i>true </i>si la casilla estaba marcada, <i>false </i>en caso contrario.
+  <li>línea 22: asociada a la etiqueta <i>checkbox </i>del formulario. Su valor inicial sirve para marcar o desmarcar la casilla. Recibe en el momento de POST el valor <i>true </i>si la casilla ha sido marcada, <i>false </i>en caso contrario.
   </li>
-  <li>Línea 23: Asociada a la etiqueta <i>checkboxlist</i> del formulario. Los valores iniciales de la matriz seleccionan las casillas de verificación correspondientes. Se marcarán las casillas de verificación cuyo atributo <i>value </i>coincida con uno de estos valores iniciales. Tras el POST, recibe los atributos <i>value </i>de las distintas casillas de verificación marcadas.
+  <li>línea 23: asociada a la etiqueta <i>checkboxlist </i>del formulario. Los valores iniciales de la tabla seleccionan las casillas de verificación correspondientes. Se marcarán aquellas casillas cuyo atributo <i>value</i> sea igual a uno de esos valores iniciales. En el momento de la ejecución de POST, recibe los atributos <i>value </i>de las diferentes casillas marcadas.
   </li>
-  <li>Línea 24: Las cadenas que rellenarán las etiquetas de las casillas <i>de la lista de casillas</i>.
+  <li>línea 24: las cadenas de caracteres que alimentarán los rótulos de las casillas de <i>checkboxlist</i>.
   </li>
-  <li>Línea 25: Asociada <i>al campo oculto</i>. Su valor inicial establece el valor del campo oculto. Tras el envío (POST), recibirá este mismo valor, ya que el usuario no puede modificarlo.
+  <li>línea 25: asociada al campo oculto <i>hidden</i>. Su valor inicial fijará el valor del campo oculto. En el momento del POST, recibirá este mismo valor, ya que el usuario no tiene la posibilidad de modificarlo.
   </li>
-  <li>Línea 26: Asociado a la etiqueta <i>submit</i>. Durante la solicitud POST, recibe la etiqueta del botón. Este campo es opcional.
+  <li>línea 26: asociado a la etiqueta <i>submit</i>. En el momento del POST, recibe el texto del botón. Se puede prescindir de este campo.
   </li>
-  <li>Los métodos de las líneas 29, 34 y 39 se tratarán con más detalle a continuación.
+  <li>Los métodos de las líneas 29, 34 y 39 se comentarán más adelante.
   </li>
 </ul>
 
-<p><a id="refheading100631454977699"></a></p>
-<h2 id="96-la-vista-formjsp-seccion-de-confirmacion">9.6. <span style="color: #4f81bd">La vista [Form.jsp] – Sección de confirmación</span></h2>
-<p>La vista [Form.jsp] tiene una sección titulada «Confirmación de los datos introducidos» que aún no se ha tratado:</p>
-<p><img src="images/10000000000001470000019182C7CE73.png" width="229" height="281" style="width:6.061cm;height:7.433cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001470000019182C7CE73.png" /></p>
+<p><span id="refheading100631454977699" name="refheading100631454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="96-la-vista-formjsp-parte-de-confirmacion">9.6. <span style="color: #4f81bd">La vista [Form.jsp] – parte de Confirmación</span></h2>
+<p>La vista [Form.jsp] tiene una parte «Confirmación de las entradas» que aún no se ha visto:</p>
+<p><img src="images/10000000000001470000019182C7CE73.png" width="229" height="281" style="width:6.061cm;height:7.43cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001470000019182C7CE73.png" /></p>
 <p>Su código es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">page</span> <span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;text/html; charset=UTF-8&quot;</span> <span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1459,43 +1459,43 @@
 </code></pre></div>
 
 <ul>
-  <li>Línea 13: muestra el valor del campo<i> [Form].textfield</i>
+  <li>línea 13: muestra el valor del campo <i>[Form].textfield</i>
   </li>
-  <li>línea 17: muestra el valor del campo<i> [Form].password</i>
+  <li>línea 17: muestra el valor del campo <i>[Form].password</i>
   </li>
-  <li>línea 21: muestra el valor del campo<i> [Form].textarea</i>
+  <li>línea 21: muestra el valor del campo <i>[Form].textarea</i>
   </li>
-  <li>línea 25: muestra el valor del campo<i> [Form].select1</i>
+  <li>línea 25: muestra el valor del campo <i>[Form].select1</i>
   </li>
-  <li>línea 29: muestra el valor del campo<i> [Form].select2</i>
+  <li>línea 29: muestra el valor del campo <i>[Form].select2</i>
   </li>
-  <li>Línea 33: muestra los valores de la matriz<i> [Form].select3</i>. Para ello, utiliza el método<i> [Form].getSelect3SelectedValues</i>.
+  <li>línea 33: muestra los valores de la tabla <i>[Form].select3</i>. Para ello, utiliza el método <i>[Form].getSelect3SelectedValues</i>.
   </li>
-  <li>línea 37: muestra el valor del campo<i> [Form].radio</i>
+  <li>línea 37: muestra el valor del campo <i>[Form].radio</i>
   </li>
-  <li>línea 41: muestra el valor del campo<i> [Form].checkbox</i>
+  <li>línea 41: muestra el valor del campo <i>[Form].checkbox</i>
   </li>
-  <li>Línea 45: muestra los valores de la matriz<i> [Form].checkboxlist</i>. Para ello, utiliza el método<i> [Form].getCheckboxlistSelectedValues</i>.
+  <li>línea 45: muestra los valores de la tabla <i>[Form].checkboxlist</i>. Para ello, utiliza el método <i>[Form].getCheckboxlistSelectedValues</i>.
   </li>
-  <li>Línea 49: muestra el valor del campo<i> [Form].hidden</i>
+  <li>línea 49: muestra el valor del campo <i>[Form].hidden</i>
   </li>
 </ul>
 
-<p><a id="refheading100651454977699"></a></p>
-<h2 id="97-la-accion-form-seccion-de-confirmacion">9.7. <span style="color: #4f81bd">La acción [Form] – sección de confirmación</span></h2>
-<p>Los métodos  <em>getSelect3SelectedValues</em> y  <em>getCheckboxlistSelectedValues</em>  mencionados anteriormente se definen en la clase [Form]:</p>
+<p><span id="refheading100651454977699" name="refheading100651454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="97-la-accion-form-parte-de-confirmacion">9.7. <span style="color: #4f81bd">La acción [Form] – parte de confirmación</span></h2>
+<p>Los métodos <em>getSelect3SelectedValues</em> y <em>getCheckboxlistSelectedValues</em> mencionados anteriormente se definen en la clase [Form]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// valeurs sélectionnées dans champ select3</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// valores seleccionados en el campo select3</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getSelect3SelectedValues()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">getValue(select3);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// valeurs sélectionnées dans champ checkboxlist</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// valores seleccionados en el campo checkboxlist</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getCheckboxlistSelectedValues()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">getValue(checkboxlist);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// méthode utilitaire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// método de utilidad</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getValue(String[]</span><span style="color:#008080"> </span><span style="color:#000000">values)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">result</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#800000">&quot;&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">for</span><span style="color:#008080"> </span><span style="color:#000000">(String</span><span style="color:#008080"> </span><span style="color:#000000">value</span><span style="color:#008080"> </span><span style="color:#000000">:</span><span style="color:#008080"> </span><span style="color:#000000">values)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
@@ -1505,29 +1505,28 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">}</span><span style="color:#000000"></span></span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
-<p>Simplemente concatenan los elementos de las matrices que necesitan mostrar.</p>
-<p><a id="refheading100671454977699"></a></p>
-<h2 id="98-pruebas">9.8. <span style="color: #4f81bd">Pruebas</span></h2>
-<p>Al ejecutar el proyecto de NetBeans, se muestra la siguiente página inicial:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000052800000345FF63CF2A.png" width="660" height="419" style="display:inline-block; margin:4px;width:17.463cm;height:11.074cm;" class="odt-zoomable" data-zoom-src="images/100000000000052800000345FF63CF2A.png" /></td></tr></table>
+<p>Se limitan a concatenar los elementos de las tablas que deben mostrar.</p>
+<p><span id="refheading100671454977699" name="refheading100671454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="98-las-pruebas">9.8. <span style="color: #4f81bd">Las pruebas</span></h2>
+<p>Al ejecutar el proyecto NetBeans, se obtiene la siguiente página inicial:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000052800000345FF63CF2A.png" width="660" height="419" style="display:inline-block; margin:4px;width:17.463cm;height:11.074cm;" class="odt-zoomable" data-zoom-src="images/100000000000052800000345FF63CF2A.png" /></td></tr></table>
 
-<p>Los valores que se muestran en [1] y [2] provienen de los valores iniciales de los campos de la acción [Form]. Veamos algunos ejemplos:</p>
+<p>Los valores mostrados en [1] y [2] proceden de los valores iniciales de los campos de la acción [Form]. Veamos algunos ejemplos:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">textarea</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#800000">&quot;ligne1\nligne2\n&quot;</span><span style="color:#000000">;</span></span></span>
 </code></pre></div>
 
-<p>El valor del campo <em>textarea</em> explica lo que se muestra en [1A] y [2A].</p>
+<p>El valor del campo <em>textarea</em> explica las visualizaciones [1A] y [2A].</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String[]</span><span style="color:#008080"> </span><span style="color:#000000">select3</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">new</span><span style="color:#008080"> </span><span style="color:#000000">String[]{</span><span style="color:#800000">&quot;zéro&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;deux&quot;</span><span style="color:#000000">};</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String[]</span><span style="color:#008080"> </span><span style="color:#000000">select3Values</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">new</span><span style="color:#008080"> </span><span style="color:#000000">String[]{</span><span style="color:#800000">&quot;zéro&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;un&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;deux&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;trois&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#800000">&quot;quatre&quot;</span><span style="color:#000000">};</span></span></span>
 </code></pre></div>
 
 <p>El valor del campo <em>select3Values</em> explica el contenido de la lista en [1B]. El valor del campo <em>select3</em> explica los elementos seleccionados en [1B] y mostrados en [2B].</p>
-<p>Si introducimos otros valores en el formulario y lo enviamos, los valores introducidos se enviarán a los campos correspondientes de la acción [Form]. A continuación, se volverá a mostrar la vista [Form.jsp]. Por lo tanto, nos encontramos en la misma situación que antes, salvo que los valores iniciales han sido sustituidos por los valores enviados. He aquí un ejemplo:</p>
-<p><img src="images/100000000000024F0000025497436675.png" width="383" height="386" style="width:10.13cm;height:10.216cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024F0000025497436675.png" /></p>
-<p><img src="images/100000000000017D00000165E6DCFA9C.png" width="267" height="250" style="width:7.061cm;height:6.616cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017D00000165E6DCFA9C.png" /></p>
-<p><a id="refheading91628522158564"></a></p>
+<p>Si introducimos otros valores en el formulario y lo validamos, los valores introducidos se enviarán a los campos correspondientes de la acción [Form]. A continuación, se volverá a mostrar la vista [Form.jsp]. Por lo tanto, nos encontramos en el mismo caso que anteriormente, salvo que los valores iniciales han sido sustituidos por los valores enviados. He aquí un ejemplo:</p>
+<p><img src="images/100000000000024F0000025497436675.png" width="383" height="387" style="width:10.13cm;height:10.25cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024F0000025497436675.png" /></p>
+<p><img src="images/100000000000017D00000165E6DCFA9C.png" width="267" height="250" style="width:7.061cm;height:6.609cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017D00000165E6DCFA9C.png" /></p>
+<p><span id="refheading91628522158564" name="refheading91628522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="99-la-accion-form1-y-la-vista-form1jsp">9.9. <span style="color: #4f81bd">La acción [Form1] y la vista [Form1.jsp]</span></h2>
 <p>El archivo de configuración [example.xml] configura la siguiente acción [Form1]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
@@ -1535,7 +1534,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE</span> <span style="color:#008080">struts</span> <span style="color:#808080">PUBLIC</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008080">&quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#3f7f5f">&quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">package</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;example&quot;</span> <span style="color:#7f007f">namespace</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/example&quot;</span> <span style="color:#7f007f">extends</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts-default&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">action</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form&quot;</span> <span style="color:#7f007f">class</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;example.Form&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -1551,28 +1550,28 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Líneas 11–13: La llamada a la acción [Form1] genera la vista [Form1.jsp].</p>
+<p>Líneas 11-13: la llamada a la acción [Form1] genera la vista [Form1.jsp].</p>
 <p>La acción [Form1] es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> example;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.opensymphony.xwork2.ActionSupport;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form1 </span><span style="font-weight:bold;color:#7f0055">extends</span><span style="color:#000000"> ActionSupport{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// constructor without parameters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// constructor sin parámetros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form1() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// form fields</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// campos del formulario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Data data=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Data();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#3f5fbf">/**</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f5fbf">   * </span><span style="font-weight:bold;color:#7f9fbf">@return</span><span style="color:#3f5fbf"> the data</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Data getData() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> data;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#3f5fbf">/**</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f5fbf">   * </span><span style="font-weight:bold;color:#7f9fbf">@param</span><span style="color:#3f5fbf"> data the data to set</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   */</span></span>
@@ -1582,17 +1581,17 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>La acción [Form1] es idéntica a la acción [Form], salvo que su parte de modelo se ha trasladado a una clase independiente, la clase [Data], en la línea 11. La clase [Data] es la siguiente:</p>
+<p>La acción [Form1] es idéntica a la acción [Form], salvo que su parte de modelo se ha trasladado a una clase anexa, la clase [Data], línea 11. La clase [Data] es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> example;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Data {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// constructor without parameters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// constructor sin parámetros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Data() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#000000"></span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f5f">// form fields</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f5f">// campos del formulario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String textfield = </span><span style="color:#2a00ff">&quot;texte&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String password = </span><span style="color:#2a00ff">&quot;secret&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String textarea = </span><span style="color:#2a00ff">&quot;ligne1\nligne2\n&quot;</span><span style="color:#000000">;</span></span></span>
@@ -1609,18 +1608,18 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String[] checkboxlistValues = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> String[]{</span><span style="color:#2a00ff">&quot;voiture&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;tram&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;vélo&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;bus&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;métro&quot;</span><span style="color:#000000">};</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String hidden = </span><span style="color:#2a00ff">&quot;initial&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String submitText;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// values selected in select3 field</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// valores seleccionados en el campo select3</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String getSelect3SelectedValues() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> getValue(select3);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// values selected in checkboxlist field</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// valores seleccionados en el campo checkboxlist</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String getCheckboxlistSelectedValues() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> getValue(checkboxlist);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// utilitarian method</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// método de utilidad</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String getValue(String[] values) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    String result = </span><span style="color:#2a00ff">&quot;&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">for</span><span style="color:#000000"> (String value : values) {</span></span></span>
@@ -1628,10 +1627,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> result;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters y setters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f5fbf">....</span><span style="color:#3f5fbf"></span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
@@ -1645,7 +1644,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.titre&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:head</span><span style="color:#008080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">body</span> <span style="color:#7f007f">background</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:url</span> <span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/ressources/standard.jpg&quot;</span><span style="color:#008080">/&gt;</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.message&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.langues&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;</span></span></span>
@@ -1728,21 +1727,21 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>La diferencia entre las vistas [Form] y [Form1] se puede ilustrar con la línea 27 que se muestra a continuación:</p>
+<p>La diferencia entre las vistas [Form] y [Form1] puede ilustrarse con la línea 27 que se reproduce a continuación:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:textfield</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;data.textfield&quot;</span> <span style="color:#7f007f">key</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.textfield&quot;</span> <span style="color:#008080">/&gt;</span></span></span>
 </code></pre></div>
 
-<p>El campo de entrada está vinculado, tanto para lectura como para escritura, al campo <em>data.textfield</em> de la acción [Form1]. Recuerde que, tras la ejecución, la vista puede acceder a las propiedades de la acción [Form1]. Por lo tanto, el atributo <em>name</em> anterior se evaluará como <em>[Form1].getData().getTextField()</em>. Por lo tanto, los dos métodos <em>get</em> anteriores deben existir.</p>
-<p><a id="refheading91630522158564"></a></p>
-<h2 id="910-la-accion-form2-y-la-vista-form2jsp">9.10. <span style="color: #4f81bd"><strong>La acción [Form2] y la vista [Form2.jsp]</strong></span></h2>
+<p>El campo de entrada está vinculado, tanto en lectura como en escritura, al campo <em>data.textfield</em> de la acción [Form1]. Cabe recordar que, tras la ejecución, las propiedades de la acción [Form1] son accesibles desde la vista. Por lo tanto, el atributo <em>name</em> anterior se evaluará como <em>[Form1].getData().getTextField()</em>. Por lo tanto, es necesario que existan los dos métodos <em>get</em> anteriores.</p>
+<p><span id="refheading91630522158564" name="refheading91630522158564" class="odt-bookmark-anchor"></span></p>
+<h2 id="910-la-accion-form2-y-la-vista-form2jsp">9.10. <span style="color: #4f81bd">La acción [Form2] y la vista [Form2.jsp]</span></h2>
 <p>El archivo de configuración [example.xml] configura la siguiente acción [Form2]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;1.0&quot;</span> <span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span> <span style="color:#008080">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE</span> <span style="color:#008080">struts</span> <span style="color:#808080">PUBLIC</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008080">&quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#3f7f5f">&quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">package</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;example&quot;</span> <span style="color:#7f007f">namespace</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/example&quot;</span> <span style="color:#7f007f">extends</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts-default&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">action</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form&quot;</span> <span style="color:#7f007f">class</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;example.Form&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -1758,20 +1757,20 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Líneas 14–16: La llamada a la acción [Form2] genera la vista [Form2.jsp].</p>
+<p>Líneas 14-16: la llamada a la acción [Form2] genera la vista [Form2.jsp].</p>
 <p>La acción [Form2] es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> example;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.opensymphony.xwork2.ActionSupport;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.opensymphony.xwork2.ModelDriven;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form2 </span><span style="font-weight:bold;color:#7f0055">extends</span><span style="color:#000000"> ActionSupport </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> ModelDriven {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// constructor without parameters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// constructor sin parámetros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form2() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// action model</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// modelo de la acción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Object getModel() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Data();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -1779,11 +1778,11 @@
 </code></pre></div>
 
 <ul>
-  <li>Línea 6: La acción [Form2] implementa la interfaz [<b>ModelDriven</b>]. Solo hay un método que implementar: el método <b>getModel </b>de la línea 12. Este método devuelve una instancia de la clase [Data] mencionada anteriormente.
+  <li>línea 6: la acción [Form2] implementa la interfaz [ModelDriven]. Solo hay un método que implementar, el método <b>getModel </b>de la línea 12. Este devuelve una instancia de la clase [Data] estudiada anteriormente.
   </li>
 </ul>
 
-<p>El hecho de que la acción [Form2] implemente la interfaz [<strong>ModelDriven</strong>] tiene la siguiente consecuencia: la vista que se muestra tras la acción [Form2] tiene acceso directo a las propiedades del modelo de la acción [Form2], que son devueltas por el método <strong>getModel</strong>(). Por lo tanto, la vista [Form2.jsp] vuelve a ser la misma que con la acción [Form] inicial:</p>
+<p>El hecho de que la acción [Form2] implemente la interfaz [ModelDriven] tiene la siguiente consecuencia: la vista mostrada tras la acción [Form2] tiene acceso directo a las propiedades del modelo de la acción [Form2], ya que este es devuelto por el método <strong>getModel</strong>(). Por lo tanto, la vista [Form2.jsp] vuelve a ser lo que era con la acción [Form] inicial:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">page</span> <span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;text/html; charset=UTF-8&quot;</span> <span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">taglib</span> <span style="color:#7f007f">prefix</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;s&quot;</span> <span style="color:#7f007f">uri</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/struts-tags&quot;</span> <span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1792,7 +1791,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.titre&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:head</span><span style="color:#008080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">body</span> <span style="color:#7f007f">background</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:url</span> <span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/ressources/standard.jpg&quot;</span><span style="color:#008080">/&gt;</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.message&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.langues&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;</span></span></span>
@@ -1875,28 +1874,26 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Así que la línea 27, que antes era:</p>
+<p>Así, la línea 27, que antes era:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:textfield</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;data.textfield&quot;</span> <span style="color:#7f007f">key</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.textfield&quot;</span> <span style="color:#008080">/&gt;</span></span></span>
 </code></pre></div>
 
-<p>pasa a ser:</p>
+<p>vuelve a ser:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:textfield</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;textfield&quot;</span> <span style="color:#7f007f">key</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Form.textfield&quot;</span> <span style="color:#008080">/&gt;</span></span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">La ventaja de situar el modelo fuera de la vista es que esta arquitectura delimita con mayor claridad las funcionalidades de cada elemento de la arquitectura MVC. El modelo M se identifica claramente mediante una clase. Además, el modelo puede existir antes que las acciones. Así, si una aplicación web gestiona una base de datos de personas, es probable que exista la clase </span><em><span style="color: #000000">Person</span></em><span style="color: #000000">. Si una acción proporciona un formulario de entrada para crear una nueva persona, el modelo para esta acción es obvio: es la clase </span><em><span style="color: #000000">Person</span></em><span style="color: #000000">.</span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Vimos lo sencillo que era cambiar de la acción</span> [Form] a la acción [Form2]:</p>
+<p><span style="color: #000000">La ventaja de situar el modelo fuera de la vista es que esta arquitectura delimita con mayor claridad las funcionalidades de cada elemento de la arquitectura MVC. El modelo M se identifica claramente mediante una clase. Además, el modelo puede existir antes que las acciones. Así, si una aplicación web gestiona una base de datos de personas, es probable que exista la clase </span><em><span style="color: #000000">Personne</span></em><span style="color: #000000">. Si una acción ofrece un formulario de entrada para crear una nueva persona, el modelo de esta acción está claro: es la clase </span><em><span style="color: #000000">Personne</span></em><span style="color: #000000">.</span></p>
+<p><span style="color: #000000">Hemos visto lo sencillo que ha sido pasar de la acción </span>[Form] a la acción [Form2]:</p>
 <ul>
-  <li>el modelo <b>M </b>de la vista <b>V </b>se ha encapsulado en una clase independiente
+  <li>el modelo <b>M </b>de la vista <b>V </b>se ha encapsulado en una clase aparte
   </li>
-  <li>la acción que genera la vista utilizando este modelo implementa la interfaz <b>ModelDriven </b>con el método <b>getModel</b>, que devuelve una instancia del modelo <b>M</b>. La acción puede entonces considerarse una extensión del controlador <b>C</b> de Struts 2, la clase <b>FilterDispatcher</b>.
+  <li>la acción que genera la vista utilizando este modelo implementa la interfaz <b>ModelDriven </b>con el método <b>getModel </b>que devuelve una instancia del modelo <b>M</b>. La acción puede verse entonces como una extensión del controlador <b>C </b>de Struts 2, la clase <b>FilterDispatcher</b>.
   </li>
 </ul>
 
-<p>El lector puede aplicar este enfoque a cualquier acción descrita a continuación.</p>
+<p>El lector podrá aplicar este enfoque a cualquier acción descrita a continuación.</p>
 
 
 

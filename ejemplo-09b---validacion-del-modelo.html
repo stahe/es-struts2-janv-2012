@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-struts2-janv-2012/ejemplo-09b---validacion-de-modelos.html">
+        <link rel="canonical" href="https://stahe.github.io/es-struts2-janv-2012/ejemplo-09b---validacion-del-modelo.html">
       
       
         <link rel="prev" href="ejemplo-09-conversion-y-validacion-de-numeros-enteros.html">
       
       
-        <link rel="next" href="ejemplo-10-conversion-y-validacion-de-numeros-reales.html">
+        <link rel="next" href="ejemplo-10---conversion-y-validacion-de-numeros-reales.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>12. Ejemplo 09B – Validación de modelos - Introducción a Struts 2 a través de ejemplos</title>
+        <title>12. Ejemplo 09B – Validación del modelo - Introducción a Struts 2 a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#12-ejemplo-09b-validacion-de-modelos" class="md-skip">
+        <a href="#12-ejemplo-09b-validacion-del-modelo" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              12. Ejemplo 09B – Validación de modelos
+              12. Ejemplo 09B – Validación del modelo
             
           </span>
         </div>
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-03---claves-de-navegacion.html" class="md-nav__link">
+      <a href="ejemplo-03---las-claves-de-navegacion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Ejemplo 03 – Claves de navegación
+    4. Ejemplo 03 – Las claves de navegación
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-05b---navegacion-por-un-formulario-de-introduccion-de-datos.html" class="md-nav__link">
+      <a href="ejemplo-05b---navegacion-en-un-formulario-de-entrada.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Ejemplo 05B – Navegación por un formulario de introducción de datos
+    7. Ejemplo 05B – Navegación en un formulario de entrada
   
 
     
@@ -519,14 +521,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-07---etiquetas-de-formulario.html" class="md-nav__link">
+      <a href="ejemplo-07---las-etiquetas-de-formulario.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Ejemplo 07 – Etiquetas de formulario
+    9. Ejemplo 07 – Las etiquetas de formulario
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-08---etiquetas-asociadas-a-listas.html" class="md-nav__link">
+      <a href="ejemplo-08-las-etiquetas-asociadas-a-listas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Ejemplo 08 - Etiquetas asociadas a listas
+    10. Ejemplo 08: Las etiquetas asociadas a listas
   
 
     
@@ -609,14 +611,14 @@
         
       
       
-      <a href="ejemplo-09b---validacion-de-modelos.html" class="md-nav__link md-nav__link--active">
+      <a href="ejemplo-09b---validacion-del-modelo.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Ejemplo 09B – Validación de modelos
+    12. Ejemplo 09B – Validación del modelo
   
 
     
@@ -637,14 +639,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-10-conversion-y-validacion-de-numeros-reales.html" class="md-nav__link">
+      <a href="ejemplo-10---conversion-y-validacion-de-numeros-reales.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Ejemplo 10: Conversión y validación de números reales
+    13. Ejemplo 10 – Conversión y validación de números reales
   
 
     
@@ -664,14 +666,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-11-conversion-y-validacion-de-fechas.html" class="md-nav__link">
+      <a href="ejemplo-11---conversion-y-validacion-de-fechas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Ejemplo 11: Conversión y validación de fechas
+    14. Ejemplo 11 – Conversión y validación de fechas
   
 
     
@@ -691,14 +693,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-12-diversas-conversiones-y-validaciones.html" class="md-nav__link">
+      <a href="ejemplo-12---conversiones-y-validaciones-diversas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Ejemplo 12: diversas conversiones y validaciones
+    15. Ejemplo 12 – Conversiones y validaciones diversas
   
 
     
@@ -806,7 +808,7 @@
   <span class="md-ellipsis">
     
   
-    19. Caso práctico – Versión 1
+    19. Caso práctico – versión 1
   
 
     
@@ -826,14 +828,14 @@
   
   
     <li class="md-nav__item">
-      <a href="estudio-de-caso---version-2.html" class="md-nav__link">
+      <a href="caso-practico---version-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    20. Estudio de caso – Versión 2
+    20. Caso práctico – versión 2
   
 
     
@@ -890,14 +892,13 @@
 
 
 
-<p><a id="refheading91674522158564"></a></p>
-<h1 id="12-ejemplo-09b-validacion-de-modelos">12. <span style="color: #365f91">Ejemplo 09B – Validación de modelos</span></h1>
-<p><span style="color: #000000"> </span></p>
+<p><span id="refheading91674522158564" name="refheading91674522158564" class="odt-bookmark-anchor"></span></p>
+<h1 id="12-ejemplo-09b-validacion-del-modelo">12. <span style="color: #365f91"><strong>Ejemplo 09B – Validación del modelo</strong></span></h1>
 <p><span style="color: #000000">La siguiente aplicación es una variante de la anterior. Anteriormente, para la acción </span><strong><span style="color: #000000">A</span></strong><span style="color: #000000">:</span></p>
 <ul>
   <li>el archivo de reglas de validación se llamaba <b>A-validation.xml</b>
   </li>
-  <li>el archivo de mensajes de error de validación se llamaba <b>A.properties</b>
+  <li>el archivo de mensajes de error de la validación se llamaba <b>A.properties</b>
   </li>
 </ul>
 
@@ -905,20 +906,20 @@
 <ul>
   <li>el archivo de reglas de validación se llama <b>M-validation.xml</b>
   </li>
-  <li>el archivo de mensajes de error de validación se llama <b>M.properties</b>
+  <li>el archivo de mensajes de error de la validación se llama <b>M.properties</b>
   </li>
-  <li>El archivo<b> A-validation.xml </b>sigue existiendo, pero su contenido redirige las reglas de validación al archivo<b> M-validation.xml</b>.
+  <li>el archivo <b>A-validation.xml </b>sigue existiendo, pero con un contenido que redirige las reglas de validación al archivo <b>M-validation.xml</b>.
   </li>
 </ul>
 
 <p>Estos son los únicos cambios que realizaremos con respecto a la versión anterior.</p>
-<p>El proyecto de NetBeans es el siguiente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001830000017319E91CC2.png" width="194" height="186" style="display:inline-block; margin:4px;width:5.121cm;height:4.909cm;" class="odt-zoomable" data-zoom-src="images/10000000000001830000017319E91CC2.png" /></td></tr></table>
+<p>El proyecto NetBeans es el siguiente:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001830000017319E91CC2.png" width="194" height="186" style="display:inline-block; margin:4px;width:5.121cm;height:4.909cm;" class="odt-zoomable" data-zoom-src="images/10000000000001830000017319E91CC2.png" /></td></tr></table>
 
 <ul>
   <li>en [1], la acción [FormInt] y su archivo de validación
   </li>
-  <li>en [2], su modelo [FormIntModel], el archivo de validación de este modelo y los mensajes asociados a este modelo.
+  <li>en [2], su plantilla [FormIntModel], el archivo de validación de esta plantilla y los mensajes asociados a esta plantilla.
   </li>
 </ul>
 
@@ -930,8 +931,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content">EN&quot; &quot;http://www.opensymphony.com/xwork/xwork-validator-1.0.2.dtd&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">--&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE</span> <span style="color:#008080">validators</span> <span style="color:#808080">PUBLIC</span> <span style="color:#008080">&quot;-//OpenSymphony Group//XWork Validator 1.0.2//</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">EN&quot;</span> <span style="color:#3f7f5f">&quot;http://localhost:8084/exemple-09B/example/xwork-validator-1.0.2.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">EN&quot; &quot;http://localhost:8084/ejemplo-09B/ejemplo/xwork-validator-1.0.2.dtd&quot;&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">validators</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">field</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;model&quot;</span> <span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">field-validator</span> <span style="color:#7f007f">type</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;visitor&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -942,10 +943,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">validators</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>No vamos a intentar explicar el contenido de este archivo. Lo tomaremos tal cual, teniendo en cuenta su propósito: delegar las reglas de validación al modelo. Quizás te preguntes para qué sirve esto. De hecho, es posible que el modelo, sus reglas de validación y sus mensajes ya existan y sean utilizados por diferentes acciones. En lugar de repetir las mismas reglas de validación y mensajes para diferentes acciones, es mejor delegar estas funcionalidades al modelo.</p>
+<p>No vamos a intentar explicar el contenido de este archivo. Lo tomaremos tal cual, recordando su funcionalidad: trasladar las reglas de validación al modelo. Cabe preguntarse para qué sirve esto. De hecho, el modelo, sus reglas de validación y sus mensajes pueden existir previamente y ser utilizados por diferentes acciones. En lugar de repetir las mismas reglas de validación y mensajes para las diferentes acciones, es preferible delegar estas funcionalidades al modelo.</p>
 <p>El archivo [FormIntModel-validation.xml] es idéntico al archivo [FormInt-validation.xml] de la versión anterior.</p>
 <p>El archivo [FormIntModel.properties] es idéntico al archivo [FormInt.properties] de la versión anterior.</p>
-<p>Se invita a los lectores a probar esta nueva versión.</p>
+<p>Se invita al lector a probar esta nueva versión.</p>
 
 
 
